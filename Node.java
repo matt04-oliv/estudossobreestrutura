@@ -1,19 +1,19 @@
 public class Node {
 
-    private int dado;
+    private String titulo;
     private Node proximo;
 
-    public Node(int dado) {
-        this.dado = dado;
+    public Node(String titulo) {
+        this.titulo = titulo;
         this.proximo = null;
     }
 
-    public int getDado(){
-        return dado;
+    public String getTitulo(){
+        return titulo;
     }
 
-    public void setDado(int dado){
-        this.dado = dado;
+    public void setTitulo(String titulo){
+        this.titulo = titulo;
     }
 
     public Node getProximo(){
@@ -26,7 +26,7 @@ public class Node {
 
     @Override
 public String toString() {
-    return "Nó {Dado = " + dado + "}";
+    return "Nó {Titulo = " + titulo + "}";
 }
 
 

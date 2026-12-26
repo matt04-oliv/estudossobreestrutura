@@ -1,16 +1,16 @@
 public class Main {
     public static void main(String[]args){
 
-        Node primeiro = new Node(10);
-        Node segundo = new Node(20);
-        Node terceiro = new Node(40);
+        
+        Playlist p = new Playlist();
+p.adicionarNoInicio("A");
+p.adicionarNoInicio("B");
+p.adicionarNoInicio("C");
 
-    primeiro.setProximo(segundo);
-    segundo.setProximo(terceiro);
+p.imprimir();
 
-    System.out.println(
-    primeiro.getProximo().getProximo().getProximo()
-);
+
+
 
     }
     
