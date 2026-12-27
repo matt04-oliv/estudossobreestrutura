@@ -1,6 +1,5 @@
 public class Playlist{
     private Node inicio;
-    private Node fim;
 
     public void adicionarNoInicio(String titulo){
         Node novoNo = new Node(titulo);
@@ -9,7 +8,7 @@ public class Playlist{
 
     }
 
-    public void adicionarNoFinal(String titulo){
+    public void adicionarNoFim(String titulo){
 
             Node novoNo = new Node(titulo);
 
@@ -37,6 +36,36 @@ public class Playlist{
         }
         System.out.println("null");
 
+    }
+
+
+    public int tamanho(){
+        int contador = 0;
+
+        Node atual = inicio;
+        while(atual != null){
+            contador++;
+            atual = atual.getProximo();
+        }
+        return contador;
+    }
+
+    public boolean contem(String titulo){
+        Node atual = inicio;
+        while(atual != null){
+            if (atual.getTitulo().equals(titulo)) {
+                return true;
+            }
+            atual = atual.getProximo();
+        }
+        return false;
+    }
+
+    public void removerPrimeira(){
+        if (inicio == null) {
+            return;
+        }
+        inicio = inicio.getProximo();
     }
 
 
