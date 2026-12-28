@@ -68,6 +68,23 @@ public class Playlist{
         inicio = inicio.getProximo();
     }
 
+    public void removerPorTitulo(String titulo){
+    Node anterior = null;
+    Node atual = inicio;
 
+    while (atual != null) {
+        if (atual.getTitulo().equals(titulo)) {
+            if (anterior == null) {
+                removerPrimeira();
+            } else {
+               anterior.setProximo(atual.getProximo());
+                
+            }
+            return;
+        }
+        anterior = atual;
+        atual = atual.getProximo();
+    }
+}
 
 }
