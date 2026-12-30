@@ -1,0 +1,2 @@
+Pequeno projeto de uma playlist de músicas em Java, implementada com lista encadeada para estudar como funcionam os nós. A explicação teórica está em ESTRUTURA DE DADOS EM JAVA.md
+Funções: adicionarNoInicio, adicionarNoFim, imprimir, tamanho, contem, removerPrimeira, removerPorTitulo
