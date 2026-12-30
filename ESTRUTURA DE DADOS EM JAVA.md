@@ -213,11 +213,8 @@ Casos para sempre testar: remover o primeiro, um do meio, o último, um título 
 
 **Dicas de método:** desenhe as setas no papel antes de codar e, quando travar, use o debugger do VS Code (breakpoint com F9, rodar com F5 e avançar com F10) para ver `atual` e `anterior` a cada volta.
 
-## 11. Próximo passo: Generics
 
-O `Node` guarda apenas `String`. Para guardar `int`, `Conta` ou `Cliente`, seria preciso copiar a classe várias vezes. **Generics** resolve isso: `Node<T>` guarda qualquer tipo `T`, escolhido na hora de criar. Exercício de fixação: transformar `Node` e `Playlist` em versões genéricas.
-
-## 12. Perguntas de revisão
+## 11. Perguntas de revisão
 
 **O que é um nó?** Um objeto com um dado e uma referência para o próximo nó.
 
