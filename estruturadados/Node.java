@@ -1,32 +1,32 @@
-public class Node {
+public class Node<T> {
 
-    private String titulo;
-    private Node proximo;
+    private T valor;
+    private Node<T> proximo;
 
-    public Node(String titulo) {
-        this.titulo = titulo;
+    public Node(T valor) {
         this.proximo = null;
+        this.valor = valor;
     }
 
-    public String getTitulo(){
-        return titulo;
+    public T getValor(){
+        return valor;
     }
 
-    public void setTitulo(String titulo){
-        this.titulo = titulo;
+    public void setValor(T valor){
+        this.valor = valor;
     }
 
-    public Node getProximo(){
+    public Node<T> getProximo(){
         return proximo;
     }
 
-    public void setProximo(Node proximo){
+    public void setProximo(Node<T> proximo){
         this.proximo = proximo;
     }
 
     @Override
 public String toString() {
-    return "Nó {Titulo = " + titulo + "}";
+    return "Nó {Titulo = " + valor + "}";
 }
 
 
