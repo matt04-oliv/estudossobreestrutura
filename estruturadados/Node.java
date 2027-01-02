@@ -26,7 +26,7 @@ public class Node<T> {
 
     @Override
 public String toString() {
-    return "Nó {Titulo = " + valor + "}";
+    return "Nó {Valor = " + valor + "}";
 }
 
 

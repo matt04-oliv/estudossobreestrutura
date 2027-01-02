@@ -28,13 +28,13 @@ public class Main {
         System.out.println(numeros.estaVazia());
 
         System.out.println("--- Playlist ---");
-        ListaEncadeada<Playlist> playlist = new ListaEncadeada<>();
-        Playlist rock = new Playlist("Iron Man - Black Sabbath ");
+        ListaEncadeada<Musica> playlist = new ListaEncadeada<>();
+        Musica rock = new Musica("Iron Man - Black Sabbath ");
         playlist.adicionarNoFim(rock);
-        playlist.adicionarNoFim(new Playlist("Change - Deftones"));
+        playlist.adicionarNoFim(new Musica("Change - Deftones"));
         playlist.imprimir();
         System.out.println(playlist.contem(rock));
-        System.out.println(playlist.contem(new Playlist("Bender - Sevendust")));
+        System.out.println(playlist.contem(new Musica("Bender - Sevendust")));
 
         System.out.println("--- Teste do fim ---");
         ListaEncadeada<Integer> t = new ListaEncadeada<>();

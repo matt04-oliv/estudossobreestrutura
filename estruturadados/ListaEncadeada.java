@@ -2,13 +2,13 @@ import java.util.Objects;
 
 public class ListaEncadeada<T> {
     private Node<T> inicio;
-    private Node<T> fim; // Parte D
+    private Node<T> fim; 
 
-    public boolean estaVazia() { // Parte C
+    public boolean estaVazia() { 
         return inicio == null;
     }
 
-    public T primeiro() { // Parte C
+    public T primeiro() { 
         if (estaVazia()) {
             return null;
         }
@@ -20,7 +20,7 @@ public class ListaEncadeada<T> {
 
         if (estaVazia()) {
             inicio = novoNo;
-            fim = novoNo; // Parte D: lista vazia -> inicio e fim são o mesmo nó
+            fim = novoNo; 
         } else {
             novoNo.setProximo(inicio);
             inicio = novoNo;
@@ -32,9 +32,9 @@ public class ListaEncadeada<T> {
 
         if (estaVazia()) {
             inicio = novoNo;
-            fim = novoNo; // Parte D: situação 1
+            fim = novoNo; 
         } else {
-            fim.setProximo(novoNo); // Direto, sem percorrer a lista!
+            fim.setProximo(novoNo); 
             fim = novoNo;
         }
     }
@@ -72,7 +72,7 @@ public class ListaEncadeada<T> {
         return false;
     }
 
-    public T removerPrimeira() { // Parte C
+    public T removerPrimeira() {
         if (estaVazia()) {
             return null;
         }
@@ -81,7 +81,7 @@ public class ListaEncadeada<T> {
         inicio = inicio.getProximo();
 
         if (inicio == null) {
-            fim = null; // Parte D: situação 2 (removeu o único nó)
+            fim = null; 
         }
 
         return valorRemovido;
@@ -99,7 +99,7 @@ public class ListaEncadeada<T> {
                     anterior.setProximo(atual.getProximo());
 
                     if (atual == fim) {
-                        fim = anterior; // Parte D: situação 3 (removeu o último nó)
+                        fim = anterior;
                     }
                 }
                 return;

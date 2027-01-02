@@ -1,7 +1,7 @@
-public class Playlist {
+public class Musica {
     private String titulo;
 
-    public Playlist(String titulo){
+    public Musica(String titulo){
         this.titulo = titulo;
     }
 
