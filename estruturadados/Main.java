@@ -4,7 +4,7 @@ public class Main {
         
     Playlist p = new Playlist();
 System.out.println(p.tamanho());       // 0
-p.removerPrimeira();                    // não pode dar erro
+p.removerPrimeira();                    // n pode dar erro
 p.adicionarNoFim("A");
 p.adicionarNoFim("B");
 p.adicionarNoFim("C");
